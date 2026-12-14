@@ -8,8 +8,10 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincent-bichat/)
-[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:vincent.bichat@epitech.eu)
+[![Website](https://img.shields.io/badge/vincent--bichat.fr-101010?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.vincent-bichat.fr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vincent-bichat)
+[![Malt](https://img.shields.io/badge/Malt-FC5757?style=for-the-badge&logoColor=white)](https://www.malt.fr/profile/vincentbichat)
+[![Email](https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@vincent-bichat.fr)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vincent_bct34/)
 
 </div>
@@ -17,6 +19,8 @@
 ---
 
 ### About
+
+I'm a freelance web developer based in Oullins, near Lyon, France ([vincent-bichat.fr](https://www.vincent-bichat.fr/)). Trained at Epitech, I build websites and custom software for small businesses, take over old software that no longer works, and stay available after delivery. Case studies: [Opéra Orchestre National Montpellier registration platform](https://www.vincent-bichat.fr/projets/plateforme-inscriptions-opera-montpellier), [UAR ICS portal](https://www.vincent-bichat.fr/projets/portail-uar-ics-universite-montpellier).
 
 Full-stack developer trained at **Epitech**, equally at home shipping product features on the web and getting my hands dirty with low-level C/C++ and functional programming. I care about clean architecture, performance that's measured rather than assumed, and code other humans can actually read.
 
