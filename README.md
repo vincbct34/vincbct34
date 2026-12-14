@@ -20,7 +20,7 @@
 
 ### About
 
-**[Vincent Bichat](https://www.vincent-bichat.fr/)** is a freelance web developer based in Oullins, near Lyon, France. Trained at Epitech, he builds websites and custom software for small businesses, takes over old software that no longer works, and stays available after delivery. Case studies: [Opéra Orchestre National Montpellier registration platform](https://www.vincent-bichat.fr/projets/plateforme-inscriptions-opera-montpellier), [UAR ICS portal](https://www.vincent-bichat.fr/projets/portail-uar-ics-universite-montpellier).
+I'm a freelance web developer based in Oullins, near Lyon, France ([vincent-bichat.fr](https://www.vincent-bichat.fr/)). Trained at Epitech, I build websites and custom software for small businesses, take over old software that no longer works, and stay available after delivery. Case studies: [Opéra Orchestre National Montpellier registration platform](https://www.vincent-bichat.fr/projets/plateforme-inscriptions-opera-montpellier), [UAR ICS portal](https://www.vincent-bichat.fr/projets/portail-uar-ics-universite-montpellier).
 
 Full-stack developer trained at **Epitech**, equally at home shipping product features on the web and getting my hands dirty with low-level C/C++ and functional programming. I care about clean architecture, performance that's measured rather than assumed, and code other humans can actually read.
 
